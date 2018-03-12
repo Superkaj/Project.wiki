@@ -1,5 +1,16 @@
 Welcome to the Building List!
 
+## Administration
+
+### Small-Station:
+Description: The small station is the command center of the base. It will generate power to all nearby buildings, should the small-station be destroyed, ALL nearby buildings will deactivate.
+HP: 3000
+Power Range: 3000
+Power Generated: 1000
+Costs: 10000 Metal
+Costs: 3000 Crystal
+Costs: 1000 Uranium
+
 ## Defensive
 
 ### Wall:

@@ -42,3 +42,14 @@ Damage: 20
 CD: 0.5s - reload
 Magazine: None
 Overheat: None
+
+## Ion
+Description: Ion does not deal damage, but instead disables components and .
+
+### Laser-Mk I:
+Description: The smallest and simplest laser weaponry.
+Costs: N/A Cash
+Damage: 5
+CD: 0.5s - reload
+Magazine: None
+Overheat: None

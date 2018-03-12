@@ -104,6 +104,16 @@ Attack-Speed: Every 2.5 seconds.
 Range: 1000
 Costs: 600 Metal
 
+### Missile Turret:
+Description: The missile turret deals great damage against ships, and the guided missiles makes it hard to dodge.
+HP: 100
+Armor: 15% - Reduction
+Damage: 30
+Special: Guided projectile.
+Attack-Speed: Every 2.5 seconds.
+Range: 1000
+Costs: 1000 Metal
+
 ### Beam Turret:
 Description: The laser turret is impossible to dodge, making it the ideal defense system against smaller ships. Their damage and armor is minor though.
 HP: 100

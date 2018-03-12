@@ -24,3 +24,75 @@ Damage: 35
 Attack-Speed: Every 2.5 seconds.
 Range: 1000
 Costs: 600 Metal
+
+### Beam Turret:
+Description: The laser turret is impossible to dodge, making it the ideal defense system against smaller ships. Their damage and armor is minor though.
+HP: 100
+Armor: 5% - Reduction
+Damage: 1
+Attack-Speed: Every 0.1 seconds.
+Range: 1000
+Costs: 700 Metal
+Costs: 100 Crystal
+
+### Dual-Beam Turret:
+Description: The laser turret is impossible to dodge, making it the ideal defense system against smaller ships. The dual system allows it to deal twice the amount of damage, but still lacks armor.
+HP: 125
+Armor: 5% - Reduction
+Damage: 2
+Attack-Speed: Every 0.1 seconds.
+Range: 1000
+Costs: 1200 Metal
+Costs: 200 Crystal
+
+### Gatling Laser Turret:
+Description: The Gatling Laser Turret can deal massive damage over a short duration, but may overheat if in constant combat. The Gatling Laser will also target inbound missiles, making it a great support turret in your defense. The low range makes it horrible to fight enemies on its own.
+HP: 100
+Armor: 10% - Reduction
+Damage: 6
+Attack-Speed: Every 0.25 seconds.
+Range: 750
+Costs: 1000 Metal
+Costs: 75 Crystal
+
+### Ion Turret:
+Description: The small Ion turret cannot destroy ships by it self, but can make the caution less pilots trapped when stunned. The Ion turret stuns enemy ships making them uncontrollable and easy cannon fodder for your turrets!
+HP: 90
+Armor: 10% - Reduction
+Damage: 0
+Attack-Speed: Every 2.5 seconds.
+Range: 1100
+Special: Stuns for 1 seconds.
+Costs: 800 Metal
+Costs: 500 Crystal
+
+### Gauss Turret:
+Description: The Gauss turret fends off the enemies from distance. With twice the range and projectile speed, the enemy will have no choice but to leave your base far away and raid somewhere else.
+HP: 125
+Armor: 10% - Reduction
+Damage: 75
+Attack-Speed: Every 7.5 seconds.
+Range: 2200
+Special: Pushes ships away on impact.
+Costs: 2500 Metal
+Costs: 600 Crystal
+
+### Heavy Plasma Turret:
+Description: When the enemy brings Battleships, you will stand no chance unless you install the Heavy Plasma Turret. The slow but hard hitting projectiles gives the heavy slow ships a hard time.
+HP: 250
+Armor: 20% - Reduction
+Damage: 750
+Attack-Speed: Every 6 seconds.
+Range: 1600
+Special: Slow turret rotation.
+Costs: 12500 Metal
+Costs: 3000 Crystal
+
+### Small-Shield:
+Description: The small shield protects all your nearby buildings by absorbing incoming projectiles completely. If the shield has absorbed to much damage it will deactivate itself, trying to regenerate new shield power.
+HP: 200
+Shield Power: 1000
+Shield Range: 2500
+Shield Regeneration: 1 every sec, 10 when off-line.
+Costs: 5000 Metal
+Costs: 11000 Crystal

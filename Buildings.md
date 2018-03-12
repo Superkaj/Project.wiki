@@ -86,6 +86,11 @@ Description: The wall is a concentrated Metal block, a primitive but simple way 
 HP: 100
 Costs: 50 Metal
 
+### Dense-Wall:
+Description: The dense wall is a super dense concentrated Metal block, a primitive but simple way to keep everything out. Same size as regular Wall.
+HP: 1000
+Costs: 500 Metal
+
 ### Cannon Turret:
 Description: The simple cannon turret can keep out the small ships, their simple aiming system and projectiles are easy to dodge though.
 HP: 100

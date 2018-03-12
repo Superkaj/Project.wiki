@@ -44,12 +44,60 @@ Magazine: None
 Overheat: None
 
 ## Ion
-Description: Ion does not deal damage, but instead disables components and .
+Description: Ion does not deal damage, but instead disables components and stuns the ship.
 
-### Laser-Mk I:
-Description: The smallest and simplest laser weaponry.
+### Ion-Mk I:
+Description: The smallest and simplest ion weaponry.
 Costs: N/A Cash
-Damage: 5
-CD: 0.5s - reload
+Damage: 0
+Stuns: 0.5 seconds
+CD: 2.0s - reload
 Magazine: None
 Overheat: None
+
+### Ion-Mk II:
+Description: Slightly more powerful than the MK I.
+Costs: 2000 Cash
+Damage: 0
+Stuns: 0.75 seconds
+CD: 2.0s - reload
+Magazine: None
+Overheat: None
+
+### Ion-Mk III:
+Description: Slightly more powerful than the MK II.
+Costs: N/A Cash
+Damage: 0
+Stuns: 1 seconds
+CD: 2.0s - reload
+Magazine: None
+Overheat: None
+
+### Ion-Mk VI:
+Description: Slightly more powerful than the MK III.
+Costs: N/A Cash
+Damage: 0
+Stuns: 1.25 seconds
+CD: 2.1s - reload
+Magazine: None
+Overheat: None
+
+### Ion-Mk V:
+Description: Slightly more powerful than the MK VI.
+Costs: N/A Cash
+Damage: 0
+Stuns: 1.5 seconds
+CD: 2.2s - reload
+Magazine: None
+Overheat: None
+
+## Beam
+Description: Beam Weapons are a constant laser that deals constant damage. They cannot penetrate shields, and tends to bounce off them. Beams cannot hit ballistic projectiles.
+
+### Beam-Mk I:
+Description: The smallest and simplest beam weaponry.
+Costs: N/A Cash
+Damage: 1
+CD: None - Overcharge reload: 5 sec.
+Magazine: None
+Overheat: 5 sec.

@@ -96,3 +96,30 @@ Shield Range: 2500
 Shield Regeneration: 1 every sec, 10 when off-line.
 Costs: 5000 Metal
 Costs: 11000 Crystal
+
+### Medium-Shield:
+Description: The medium shield protects all your nearby buildings by absorbing incoming projectiles completely. If the shield has absorbed to much damage it will deactivate itself, trying to regenerate new shield power.
+HP: 400
+Shield Power: 2500
+Shield Range: 3000
+Shield Regeneration: 3 every sec, 30 when off-line.
+Costs: 7000 Metal
+Costs: 25000 Crystal
+
+### Large-Shield:
+Description: The large shield protects all your nearby buildings by absorbing incoming projectiles completely. If the shield has absorbed to much damage it will deactivate itself, trying to regenerate new shield power.
+HP: 700
+Shield Power: 7500
+Shield Range: 3500
+Shield Regeneration: 12 every sec, 120 when off-line.
+Costs: 13000 Metal
+Costs: 65000 Crystal
+
+### Nano-Armorer:
+Description: The Nano-Armorer grants damage reduction to all nearby buildings. In addition, they repair the damaged buildings slowly over time.
+HP: 220
+Armor Bonus: 25% - Reduction - (does not stack with other Nano-Armorer)
+Armor Range: 1000
+Hp Regeneration: 1hp every 10th seconds.
+Costs: 9000 Metal
+Costs: 5000 Crystal

@@ -11,6 +11,39 @@ Costs: 10000 Metal
 Costs: 3000 Crystal
 Costs: 1000 Uranium
 
+### Medium-Station:
+Description: The medium station is the command center of the base. It will generate power to all nearby buildings, should the small-station be destroyed, ALL nearby buildings will deactivate.
+HP: 5000
+Power Range: 4000
+Power Generated: 2000
+Costs: 20000 Metal
+Costs: 5000 Crystal
+Costs: 2500 Uranium
+
+### Large-Station:
+Description: The large station is the command center of the base. It will generate power to all nearby buildings, should the small-station be destroyed, ALL nearby buildings will deactivate.
+HP: 8000
+Power Range: 5000
+Power Generated: 4000
+Costs: 40000 Metal
+Costs: 10000 Crystal
+Costs: 6000 Uranium
+
+### Power-Reactor:
+Description: The Power-Reactor generates additional power for the Station, but does not expand its range.
+HP: 75
+Additional Power Generated: +100 for nearest station. (must be within the Station range)
+Costs: 1000 Metal
+Costs: 1000 Crystal
+Costs: 200 Uranium
+
+### Hanger:
+Description: Players can dock inside the Hanger, which saves their ship and position as long as the Hanger lives when logged on next time. Only one Player per Hanger.
+HP: 500
+Special: Can store a Player ship.
+Costs: 5000 Metal
+Costs: 1000 Crystal
+
 ## Defensive
 
 ### Wall:

@@ -67,3 +67,30 @@ Inertia: 1
 Cargo: 3000
 Weapon Slots: 1
 Tech Slots: 1
+
+### Tow-Mk I:
+Description: The Tow-Mk I is unarmed but is the excellent choice when it comes to transporting. It carries a massive cargo hold, and has a decent speed. Just stay away from pirates!
+HP: 95
+Shield: N/a
+Armor: N/a
+Power: 25
+Speed: 13
+turn-rate: 2
+Inertia: 1
+Cargo: 8000
+Weapon Slots: N/a
+Tech Slots: 2
+
+### ???:
+Description: The ??? is the excellent choice for mining. With its unique mining passive ability, the ??? can harvest ore much faster than any of the other Rookie ships.
+Special: Ore is gathered 20% faster.
+`HP: 85`
+`Shield: N/a`
+`Armor: N/a`
+`Power: 25`
+`Speed: 8`
+`turn-rate: 2`
+`Inertia: 1`
+`Cargo: 2000`
+`Weapon Slots: 1`
+`Tech Slots: 1`

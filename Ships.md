@@ -234,3 +234,19 @@ Description: The MAMU with its highly advanced missile system, makes it a feared
 `Cargo: 1200`
 `Weapon Slots: 3`
 `Tech Slots: 4`
+
+## Destroyer Class
+Description: The Destroyer Class are specifically designed to carry large amounts of weaponry but still maintain a decent speed. The Destroyer Class is only ships made for battle.
+
+### Spearhead Class A:
+Description: The Spearhead Class A, is the fast hard hitting ship. With its primarely focus on the offensive, the Spearhead lacks largely in defense.
+`HP: 900`
+`Shield: 4 Charges, recharges every 5th second.`
+`Armor: 4%`
+`Power: 110`
+`Speed: 11`
+`turn-rate: 3`
+`Inertia: 2`
+`Cargo: 1200`
+`Weapon Slots: 3`
+`Tech Slots: 4`

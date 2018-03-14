@@ -140,7 +140,7 @@ Description: The SF116 is the most versatile of the fighter classes, excellent m
 ### Alpha-MK I:
 Description: The Alpha-MK I has both enough power and slots to be very technology advanced compared to the others, but is very expensive.
 `HP: 180`
-`Shield: 2 Charge, recharges every 5th second.`
+`Shield: 2 Charges, recharges every 5th second.`
 `Armor: 8%`
 `Power: 45`
 `Speed: 21`
@@ -162,3 +162,75 @@ Description: The Hurricane-Class A has tremendous fire power capability. But is 
 `Cargo: 100`
 `Weapon Slots: 3`
 `Tech Slots: 2`
+
+## Frigate Class
+Description: The Frigate Class is the fast swing in any fleet. They have excellent maneuvering compared to the firepower they bring. Though they dont really stand a chance against the cruisers, they will eradicate anything smaller than their own Class.
+
+### Merlin-MK I:
+Description: The Merlin-MK I is light and fast, making it excellent against Fighters and damaged Frigates.
+`HP: 450`
+`Shield: 3 Charges, recharges every 5th second.`
+`Armor: 10%`
+`Power: 70`
+`Speed: 18`
+`turn-rate: 4`
+`Inertia: 2`
+`Cargo: 2000`
+`Weapon Slots: 4`
+`Tech Slots: 4`
+
+### Falcon-I:
+Description: The Falcon-I is specialized in longer range with its unique passive ability. But is rather slow compared to other Frigates.
+`Special:Increases all range/lifetime of all Projectiles by 30%.`
+`HP: 500`
+`Shield: 3 Charges, recharges every 5th second.`
+`Armor: 10%`
+`Power: 75`
+`Speed: 10`
+`turn-rate: 3`
+`Inertia: 2`
+`Cargo: 2500`
+`Weapon Slots: 4`
+`Tech Slots: 4`
+
+### ACV-01:
+Description: The ACV-01 is the newest advancement in construction technology. Its unique special makes it ideal for building, dont bring it out in a space fight.
+`Special:Reduces the Material required for building by 5%.`
+`HP: 700`
+`Shield: N/a`
+`Armor: 3%`
+`Power: 70`
+`Speed: 8`
+`turn-rate: 3`
+`Inertia: 2`
+`Cargo: 20000`
+`Weapon Slots: 1`
+`Tech Slots: 4`
+
+### Comet Buster:
+Description: The Comet Buster is the excellent choice when it comes to mining. Fast, big cargo hold and excellent harvest speed. Making it ideal for tracking down ore and harvest it back for long runs.
+`Special:Increases the ore harvested by 50%.`
+`HP: 400`
+`Shield: 1 Charges, recharges every 5th second.`
+`Armor: N/a`
+`Power: 70`
+`Speed: 16`
+`turn-rate: 3`
+`Inertia: 2`
+`Cargo: 10000`
+`Weapon Slots: 2`
+`Tech Slots: 4`
+
+### MAMU:
+Description: The MAMU with its highly advanced missile system, makes it a feared Frigate among the Fighters. The unique special ability makes it almost impossible to dodge its fast and agile missiles.
+`Special:Increases the speed, range and turn-rate of Missiles by 25%.`
+`HP: 500`
+`Shield: 4 Charges, recharges every 5th second.`
+`Armor: 2%`
+`Power: 90`
+`Speed: 11`
+`turn-rate: 3`
+`Inertia: 2`
+`Cargo: 1200`
+`Weapon Slots: 3`
+`Tech Slots: 4`

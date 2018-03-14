@@ -81,8 +81,8 @@ Description: The Tow-Mk I is unarmed but is the excellent choice when it comes t
 `Weapon Slots: N/a`
 `Tech Slots: 2`
 
-### ???:
-Description: The ??? is the excellent choice for mining. With its unique mining passive ability, the ??? can harvest ore much faster than any of the other Rookie ships.
+### Rig-01:
+Description: The Rig-01 is the excellent choice for mining. With its unique mining passive ability, the Rig-01 can harvest ore much faster than any of the other Rookie ships.
 Special: Ore is gathered 20% faster.
 `HP: 85`
 `Shield: N/a`
@@ -94,3 +94,71 @@ Special: Ore is gathered 20% faster.
 `Cargo: 2000`
 `Weapon Slots: 1`
 `Tech Slots: 1`
+
+## Fighter Class
+Description: The Fighter Class are the same size of the Rookie ships, but much more agile and powerful. Though they cannot be used for much else than combat, and have almost no Cargo space.
+
+### Conscript:
+Description: The Conscript is weak armored, but one of the cheapest of the Fighter Classes.
+`HP: 175`
+`Shield: N/a`
+`Armor: 5%`
+`Power: 30`
+`Speed: 19`
+`turn-rate: 5`
+`Inertia: 3`
+`Cargo: 100`
+`Weapon Slots: 2`
+`Tech Slots: 2`
+
+### Pursuer:
+Description: The Pursuer is extremely fast, but lacks in Inertia and turn-rate compared to its speed, making it hard to maneuver in.
+`HP: 190`
+`Shield: 1 Charge, recharges every 5th second.`
+`Armor: 10%`
+`Power: 35`
+`Speed: 27`
+`turn-rate: 3`
+`Inertia: 1`
+`Cargo: 100`
+`Weapon Slots: 2`
+`Tech Slots: 2`
+
+### SF116:
+Description: The SF116 is the most versatile of the fighter classes, excellent maneuvering and great armor.
+`HP: 200`
+`Shield: 1 Charge, recharges every 5th second.`
+`Armor: 10%`
+`Power: 35`
+`Speed: 22`
+`turn-rate: 4`
+`Inertia: 3`
+`Cargo: 100`
+`Weapon Slots: 2`
+`Tech Slots: 2`
+
+### Alpha-MK I:
+Description: The Alpha-MK I has both enough power and slots to be very technology advanced compared to the others, but is very expensive.
+`HP: 180`
+`Shield: 2 Charge, recharges every 5th second.`
+`Armor: 8%`
+`Power: 45`
+`Speed: 21`
+`turn-rate: 4`
+`Inertia: 3`
+`Cargo: 100`
+`Weapon Slots: 2`
+`Tech Slots: 3`
+
+### Hurricane-Class A:
+Description: The Hurricane-Class A has tremendous fire power capability. But is very slow for a Fighter-Class ship.
+`HP: 210`
+`Shield: 1 Charge, recharges every 5th second.`
+`Armor: 8%`
+`Power: 35`
+`Speed: 16`
+`turn-rate: 4`
+`Inertia: 2`
+`Cargo: 100`
+`Weapon Slots: 3`
+`Tech Slots: 2`

@@ -92,12 +92,44 @@ Magazine: None
 Overheat: None
 
 ## Beam
-Description: Beam Weapons are a constant laser that deals constant damage. They cannot penetrate shields, and tends to bounce off them. Beams cannot hit ballistic projectiles.
+Description: Beam Weapons are a precise & long-ranged laser that deals constant damage. They cannot penetrate shields, and tends to bounce off them. Beams cannot hit ballistic projectiles.
 
 ### Beam-Mk I:
 Description: The smallest and simplest beam weaponry.
 Costs: N/A Cash
 Damage: 1
+CD: None - Overcharge reload: 5 sec.
+Magazine: None
+Overheat: 5 sec.
+
+### Beam-Mk II:
+Description: The smallest and simplest beam weaponry.
+Costs: N/A Cash
+Damage: 1.1
+CD: None - Overcharge reload: 5 sec.
+Magazine: None
+Overheat: 5 sec.
+
+### Beam-Mk III:
+Description: Slightly more powerful than the MK II.
+Costs: N/A Cash
+Damage: 1.2
+CD: None - Overcharge reload: 5 sec.
+Magazine: None
+Overheat: 5 sec.
+
+### Beam-Mk VI:
+Description: Slightly more powerful than the MK III.
+Costs: N/A Cash
+Damage: 1.3
+CD: None - Overcharge reload: 5 sec.
+Magazine: None
+Overheat: 5 sec.
+
+### Beam-Mk V:
+Description: Slightly more powerful than the MK VI.
+Costs: N/A Cash
+Damage: 1.4
 CD: None - Overcharge reload: 5 sec.
 Magazine: None
 Overheat: 5 sec.

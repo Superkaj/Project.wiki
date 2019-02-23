@@ -300,3 +300,41 @@ Costs: N/A Cash
 Damage: 24*(ChargeUpSec)
 CD: 0.0s
 Overheat: 3 sec. - ChargeUp
+
+## Bomb
+Description: Bombs are launched projectiles that explode upon impact or detonation. They can be destroyed by other projectiles like missiles. They are slow moving, but deal massive damage in target area.
+
+### Plasma-Mk I:
+Description: The smallest and simplest plasma weaponry.
+Costs: N/A Cash
+Damage: 8*(ChargeUpSec)
+CD: 0.0s
+Overheat: 2 sec. - ChargeUp
+
+### Plasma-Mk II:
+Description: Slightly more powerful than the MK I.
+Costs: N/A Cash
+Damage: 12*(ChargeUpSec)
+CD: 0.0s
+Overheat: 2.25 sec. - ChargeUp
+
+### Plasma-Mk III:
+Description: Slightly more powerful than the MK II.
+Costs: N/A Cash
+Damage: 16*(ChargeUpSec)
+CD: 0.0s
+Overheat: 2.5 sec. - ChargeUp
+
+### Plasma-Mk VI:
+Description: Slightly more powerful than the MK III.
+Costs: N/A Cash
+Damage: 20*(ChargeUpSec)
+CD: 0.0s
+Overheat: 2.75 sec. - ChargeUp
+
+### Plasma-Mk V:
+Description: Slightly more powerful than the MK VI.
+Costs: N/A Cash
+Damage: 24*(ChargeUpSec)
+CD: 0.0s
+Overheat: 3 sec. - ChargeUp

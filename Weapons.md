@@ -219,3 +219,47 @@ Damage: 110
 CD: 1.8s - reload
 Magazine: None
 Overheat: 1 sec. - ChargeUp
+
+
+## Cannon
+Description: Cannon weapons uses magazines, allowing them to deal burst damage over short time, but then have to reload.
+
+### Cannon-Mk I:
+Description: The smallest and simplest cannon weaponry.
+Costs: N/A Cash
+Damage: 8
+CD: 0.25s
+Reload: 5s
+Magazine: 5
+
+### Cannon-Mk II:
+Description: Slightly more powerful than the MK I.
+Costs: N/A Cash
+Damage: 10
+CD: 0.25s
+Reload: 6s
+Magazine: 6
+
+### Cannon-Mk III:
+Description: Slightly more powerful than the MK II.
+Costs: N/A Cash
+Damage: 12
+CD: 0.25s
+Reload: 7s
+Magazine: 7
+
+### Cannon-Mk VI:
+Description: Slightly more powerful than the MK III.
+Costs: N/A Cash
+Damage: 14
+CD: 0.25s
+Reload: 8s
+Magazine: 8
+
+### Cannon-Mk V:
+Description: Slightly more powerful than the MK VI.
+Costs: N/A Cash
+Damage: 16
+CD: 0.25s
+Reload: 9s
+Magazine: 9

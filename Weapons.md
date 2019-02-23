@@ -176,3 +176,46 @@ Damage: 100
 CD: 110
 Magazine: None
 Overheat: 0 sec.
+
+## Sniper
+Description: Sniper Weapons are long ranged projectiles. Allowing the Player to zoom out, by making the view follow the mouse to a certain distance. The Sniper are charged up, then firing the bullet. Fast, but dodgeable.
+
+### Sniper-Mk I:
+Description: The smallest and simplest sniper weaponry.
+Costs: N/A Cash
+Damage: 30
+CD: 1.0s - reload
+Magazine: None
+Overheat: 1 sec. - ChargeUp
+
+### Sniper-Mk II:
+Description: Slightly more powerful than the MK I.
+Costs: N/A Cash
+Damage: 50
+CD: 1.2s - reload
+Magazine: None
+Overheat: 1 sec. - ChargeUp
+
+### Sniper-Mk III:
+Description: Slightly more powerful than the MK II.
+Costs: N/A Cash
+Damage: 70
+CD: 1.4s - reload
+Magazine: None
+Overheat: 1 sec. - ChargeUp
+
+### Sniper-Mk VI:
+Description: Slightly more powerful than the MK III.
+Costs: N/A Cash
+Damage: 90
+CD: 1.6s - reload
+Magazine: None
+Overheat: 1 sec. - ChargeUp
+
+### Sniper-Mk V:
+Description: Slightly more powerful than the MK VI.
+Costs: N/A Cash
+Damage: 110
+CD: 1.8s - reload
+Magazine: None
+Overheat: 1 sec. - ChargeUp

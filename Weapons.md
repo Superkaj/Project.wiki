@@ -103,7 +103,7 @@ Magazine: None
 Overheat: 5 sec.
 
 ### Beam-Mk II:
-Description: The smallest and simplest beam weaponry.
+Description: Slightly more powerful than the MK I.
 Costs: N/A Cash
 Damage: 1.1
 CD: None - Overcharge reload: 5 sec.
@@ -133,3 +133,46 @@ Damage: 1.4
 CD: None - Overcharge reload: 5 sec.
 Magazine: None
 Overheat: 5 sec.
+
+## Missile
+Description: Missile Weapons are controllable projectiles that can both fly fast and follow directions. They Deal high damage, but have low reload speed. Projectiles can destroy them if they are hit. They start slow, but builds up speed.
+
+### Missile-Mk I:
+Description: The smallest and simplest missile weaponry.
+Costs: N/A Cash
+Damage: 60
+CD: 110
+Magazine: None
+Overheat: 0 sec.
+
+### Missile-Mk II:
+Description: Slightly more powerful than the MK I.
+Costs: N/A Cash
+Damage: 70
+CD: 110
+Magazine: None
+Overheat: 0 sec.
+
+### Missile-Mk III:
+Description: Slightly more powerful than the MK II.
+Costs: N/A Cash
+Damage: 80
+CD: 110
+Magazine: None
+Overheat: 0 sec.
+
+### Missile-Mk VI:
+Description: Slightly more powerful than the MK III.
+Costs: N/A Cash
+Damage: 90
+CD: 110
+Magazine: None
+Overheat: 0 sec.
+
+### Missile-Mk V:
+Description: Slightly more powerful than the MK VI.
+Costs: N/A Cash
+Damage: 100
+CD: 110
+Magazine: None
+Overheat: 0 sec.

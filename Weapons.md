@@ -220,7 +220,6 @@ CD: 1.8s - reload
 Magazine: None
 Overheat: 1 sec. - ChargeUp
 
-
 ## Cannon
 Description: Cannon weapons uses magazines, allowing them to deal burst damage over short time, but then have to reload.
 
@@ -263,3 +262,41 @@ Damage: 16
 CD: 0.25s
 Reload: 9s
 Magazine: 9
+
+## Plasma
+Description: Plasma are charged up AoE projectiles. The more charged, the bigger the area of effect they make on impact.
+
+### Plasma-Mk I:
+Description: The smallest and simplest plasma weaponry.
+Costs: N/A Cash
+Damage: 8*(ChargeUpSec)
+CD: 0.0s
+Overheat: 2 sec. - ChargeUp
+
+### Plasma-Mk II:
+Description: Slightly more powerful than the MK I.
+Costs: N/A Cash
+Damage: 12*(ChargeUpSec)
+CD: 0.0s
+Overheat: 2.25 sec. - ChargeUp
+
+### Plasma-Mk III:
+Description: Slightly more powerful than the MK II.
+Costs: N/A Cash
+Damage: 16*(ChargeUpSec)
+CD: 0.0s
+Overheat: 2.5 sec. - ChargeUp
+
+### Plasma-Mk VI:
+Description: Slightly more powerful than the MK III.
+Costs: N/A Cash
+Damage: 20*(ChargeUpSec)
+CD: 0.0s
+Overheat: 2.75 sec. - ChargeUp
+
+### Plasma-Mk V:
+Description: Slightly more powerful than the MK VI.
+Costs: N/A Cash
+Damage: 24*(ChargeUpSec)
+CD: 0.0s
+Overheat: 3 sec. - ChargeUp

@@ -5,7 +5,7 @@ Description: Lasers are quick and easy to use. They blast laser projectiles and 
 
 ### Laser-Mk I:
 Description: The smallest and simplest laser weaponry.
-Costs: N/A Cash
+Costs: 100 Cash
 Damage: 10
 CD: 0.5s - reload
 Magazine: None
@@ -21,7 +21,7 @@ Overheat: None
 
 ### Laser-Mk III:
 Description: Slightly more powerful than the MK II.
-Costs: 2500 Cash
+Costs: 3200 Cash
 Damage: 14
 CD: 0.5s - reload
 Magazine: None
@@ -29,7 +29,7 @@ Overheat: None
 
 ### Laser-Mk VI:
 Description: Slightly more powerful than the MK III.
-Costs: 4000 Cash
+Costs: 5600 Cash
 Damage: 16
 CD: 0.5s - reload
 Magazine: None
@@ -37,7 +37,7 @@ Overheat: None
 
 ### Laser-Mk V:
 Description: Slightly more powerful than the MK VI.
-Costs: 7000 Cash
+Costs: 9000 Cash
 Damage: 18
 CD: 0.5s - reload
 Magazine: None

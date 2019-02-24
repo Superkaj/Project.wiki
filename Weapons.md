@@ -96,7 +96,7 @@ Description: Beam Weapons are a precise & long-ranged laser that deals constant 
 
 ### Beam-Mk I:
 Description: The smallest and simplest beam weaponry.
-Costs: N/A Cash
+Costs: 100 Cash
 Damage: 1
 CD: None - Overcharge reload: 5 sec.
 Magazine: None
@@ -104,7 +104,7 @@ Overheat: 5 sec.
 
 ### Beam-Mk II:
 Description: Slightly more powerful than the MK I.
-Costs: N/A Cash
+Costs: 1200 Cash
 Damage: 1.1
 CD: None - Overcharge reload: 5 sec.
 Magazine: None
@@ -112,7 +112,7 @@ Overheat: 5 sec.
 
 ### Beam-Mk III:
 Description: Slightly more powerful than the MK II.
-Costs: N/A Cash
+Costs: 3200 Cash
 Damage: 1.2
 CD: None - Overcharge reload: 5 sec.
 Magazine: None
@@ -120,7 +120,7 @@ Overheat: 5 sec.
 
 ### Beam-Mk VI:
 Description: Slightly more powerful than the MK III.
-Costs: N/A Cash
+Costs: 5600 Cash
 Damage: 1.3
 CD: None - Overcharge reload: 5 sec.
 Magazine: None
@@ -128,7 +128,7 @@ Overheat: 5 sec.
 
 ### Beam-Mk V:
 Description: Slightly more powerful than the MK VI.
-Costs: N/A Cash
+Costs: 9000 Cash
 Damage: 1.4
 CD: None - Overcharge reload: 5 sec.
 Magazine: None

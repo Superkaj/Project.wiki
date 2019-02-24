@@ -1,6 +1,6 @@
 Here is the complete Weapon list!
 
-## Laser
+## Laser: 0-99
 Description: Lasers are quick and easy to use. They blast laser projectiles and are both equally effective against Shield and Armor.
 
 ### Laser-Mk I:
@@ -43,7 +43,50 @@ CD: 0.5s - reload
 Magazine: None
 Overheat: None
 
-## Ion
+## Beam: 100-199
+Description: Beam Weapons are a precise & long-ranged laser that deals constant damage. They cannot penetrate shields, and tends to bounce off them. Beams cannot hit ballistic projectiles.
+
+### Beam-Mk I:
+Description: The smallest and simplest beam weaponry.
+Costs: 100 Cash
+Damage: 1
+CD: None - Overcharge reload: 5 sec.
+Magazine: None
+Overheat: 5 sec.
+
+### Beam-Mk II:
+Description: Slightly more powerful than the MK I.
+Costs: 1200 Cash
+Damage: 1.1
+CD: None - Overcharge reload: 5 sec.
+Magazine: None
+Overheat: 5 sec.
+
+### Beam-Mk III:
+Description: Slightly more powerful than the MK II.
+Costs: 3200 Cash
+Damage: 1.2
+CD: None - Overcharge reload: 5 sec.
+Magazine: None
+Overheat: 5 sec.
+
+### Beam-Mk VI:
+Description: Slightly more powerful than the MK III.
+Costs: 5600 Cash
+Damage: 1.3
+CD: None - Overcharge reload: 5 sec.
+Magazine: None
+Overheat: 5 sec.
+
+### Beam-Mk V:
+Description: Slightly more powerful than the MK VI.
+Costs: 9000 Cash
+Damage: 1.4
+CD: None - Overcharge reload: 5 sec.
+Magazine: None
+Overheat: 5 sec.
+
+## Ion: 200-299
 Description: Ion does not deal damage, but instead disables components and stuns the ship.
 
 ### Ion-Mk I:
@@ -91,50 +134,7 @@ CD: 2.2s - reload
 Magazine: None
 Overheat: None
 
-## Beam
-Description: Beam Weapons are a precise & long-ranged laser that deals constant damage. They cannot penetrate shields, and tends to bounce off them. Beams cannot hit ballistic projectiles.
-
-### Beam-Mk I:
-Description: The smallest and simplest beam weaponry.
-Costs: 100 Cash
-Damage: 1
-CD: None - Overcharge reload: 5 sec.
-Magazine: None
-Overheat: 5 sec.
-
-### Beam-Mk II:
-Description: Slightly more powerful than the MK I.
-Costs: 1200 Cash
-Damage: 1.1
-CD: None - Overcharge reload: 5 sec.
-Magazine: None
-Overheat: 5 sec.
-
-### Beam-Mk III:
-Description: Slightly more powerful than the MK II.
-Costs: 3200 Cash
-Damage: 1.2
-CD: None - Overcharge reload: 5 sec.
-Magazine: None
-Overheat: 5 sec.
-
-### Beam-Mk VI:
-Description: Slightly more powerful than the MK III.
-Costs: 5600 Cash
-Damage: 1.3
-CD: None - Overcharge reload: 5 sec.
-Magazine: None
-Overheat: 5 sec.
-
-### Beam-Mk V:
-Description: Slightly more powerful than the MK VI.
-Costs: 9000 Cash
-Damage: 1.4
-CD: None - Overcharge reload: 5 sec.
-Magazine: None
-Overheat: 5 sec.
-
-## Missile
+## Missile: 300-399
 Description: Missile Weapons are controllable projectiles that can both fly fast and follow directions. They Deal high damage, but have low reload speed. Projectiles can destroy them if they are hit. They start slow, but builds up speed.
 
 ### Missile-Mk I:
@@ -177,7 +177,7 @@ CD: 110
 Magazine: None
 Overheat: 0 sec.
 
-## Sniper
+## Sniper: 400-499
 Description: Sniper Weapons are long ranged projectiles. Allowing the Player to zoom out, by making the view follow the mouse to a certain distance. The Sniper are charged up, then firing the bullet. Fast, but dodgeable.
 
 ### Sniper-Mk I:
@@ -220,7 +220,7 @@ CD: 1.8s - reload
 Magazine: None
 Overheat: 1 sec. - ChargeUp
 
-## Cannon
+## Cannon: 500-599
 Description: Cannon weapons uses magazines, allowing them to deal burst damage over short time, but then have to reload.
 
 ### Cannon-Mk I:
@@ -263,7 +263,7 @@ CD: 0.25s
 Reload: 9s
 Magazine: 9
 
-## Plasma
+## Plasma: 600-699
 Description: Plasma are charged up AoE projectiles. The more charged, the bigger the area of effect they make on impact.
 
 ### Plasma-Mk I:
@@ -301,7 +301,7 @@ Damage: 24*(ChargeUpSec)
 CD: 0.0s
 Overheat: 3 sec. - ChargeUp
 
-## Bomb
+## Bomb: 700-799
 Description: Bombs are launched projectiles that explode upon impact or detonation. They can be destroyed by other projectiles like missiles. They are slow moving, but deal massive damage in target area.
 
 ### Plasma-Mk I:
